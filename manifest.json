@@ -1,0 +1,44 @@
+{
+  "id": "./",
+  "name": "짤푼 — 10원 소액기부",
+  "short_name": "짤푼",
+  "description": "10원부터 시작하는 소액기부. 17개 시·도 미션, 예치금 이자 증식, 투명성 영수증까지 한 화면에서.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui",
+    "browser"
+  ],
+  "orientation": "any",
+  "background_color": "#F7F3E9",
+  "theme_color": "#123A2E",
+  "categories": [
+    "finance",
+    "social"
+  ],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
