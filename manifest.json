@@ -14,8 +14,8 @@
     "browser"
   ],
   "orientation": "any",
-  "background_color": "#F7F3E9",
-  "theme_color": "#123A2E",
+  "background_color": "#F2FFFA",
+  "theme_color": "#2BD3A2",
   "categories": [
     "finance",
     "social"
