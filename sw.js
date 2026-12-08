@@ -1,9 +1,10 @@
 /* 짤푼 — 10원 소액기부 — installable offline shell (own service worker, scope ./) */
-const CACHE = "jjalpun-v1";
+const CACHE = "jjalpun-v3";
 const CORE = [
   "./",
   "./index.html",
   "./manifest.json",
+  "./pwa-install.js",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./icons/apple-touch-icon-180.png"
