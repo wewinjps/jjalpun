@@ -1,5 +1,5 @@
 /* 짤푼 — 10원 소액기부 — installable offline shell (own service worker, scope ./) */
-const CACHE = "jjalpun-v4";
+const CACHE = "jjalpun-v5";
 const CORE = [
   "./",
   "./index.html",
