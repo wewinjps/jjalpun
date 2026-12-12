@@ -1,5 +1,5 @@
 /* 짤푼 — 10원 소액기부 — installable offline shell (own service worker, scope ./) */
-const CACHE = "jjalpun-v13-i1212b";
+const CACHE = "jjalpun-v13-i1212c";
 const CORE = [
   "./icon-install.js",
   "./",
